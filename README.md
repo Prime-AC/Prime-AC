@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160D24,50:48236B,100:7137A8&height=190&section=header&text=PRIMUS&fontSize=65&fontColor=E9D5FF&desc=Developer%20%26%20Digital%20Creator&descColor=C4A5E8" width="100%"/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:160D24,50:48236B,100:7137A8&amp;height=220&amp;section=header&amp;text=PRIMUS&amp;fontSize=65&amp;fontColor=E9D5FF&amp;fontAlignY=35&amp;animation=fadeIn&amp;desc=Developer%20%26%20Digital%20Creator&amp;descSize=18&amp;descColor=C4A5E8&amp;descAlignY=55" width="100%" alt="Primus Header"/>
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=A879D6&center=true&vCenter=true&width=650&lines=Developer+%26+Digital+Creator;Building+Prime+AC;Exploring+New+Technologies;Creating+Digital+Experiences;Always+Learning+%26+Building" alt="Typing SVG"/>
 
