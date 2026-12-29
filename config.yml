@@ -1,0 +1,24 @@
+profile:
+  name: Primus
+  username: Prime-AC
+  title: Developer & Digital Creator
+  website: https://prime-ac.xyz
+  discord: https://discord.gg/757X2MyVz
+
+project:
+  name: Prime AC
+  status: Active
+
+theme:
+  name: Dark Purple
+  colors:
+    background: "#160D24"
+    secondary: "#241438"
+    primary: "#7137A8"
+    accent: "#A879D6"
+    text: "#E9D5FF"
+
+github:
+  username: Prime-AC
+  stats_theme: midnight-purple
+  snake_branch: output
