@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:160D24,50:48236B,100:7137A8&amp;height=220&amp;section=header&amp;text=PRIMUS&amp;fontSize=65&amp;fontColor=E9D5FF&amp;fontAlignY=35&amp;animation=fadeIn&amp;desc=Developer%20%26%20Digital%20Creator&amp;descSize=18&amp;descColor=C4A5E8&amp;descAlignY=55" width="100%" alt="Primus Header"/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:160D24,50:48236B,100:7137A8&amp;height=220&amp;section=header&amp;text=PRIMUS&amp;fontSize=65&amp;fontColor=E9D5FF&amp;animation=fadeIn" width="100%" alt="Primus Header"/>
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;pause=1200&amp;color=A879D6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Developer+%26+Digital+Creator;Building+Prime+AC;Exploring+New+Technologies;Creating+Digital+Experiences;Always+Learning+%26+Building" alt="Typing SVG"/>
 
@@ -16,7 +18,7 @@
 
 I'm Primus, a developer and digital creator passionate about technology, software and building things.
 
-🔭 Currently working on Prime AC
+🔭­ Currently working on Prime AC
 🤝 Looking for contributors and collaborators.
 🌱 Always exploring new technologies.
 💻 Interested in software development and creative projects.
@@ -54,7 +56,7 @@ Tools & Technologies
 
 <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:160D24,50:7137A8,100:241438&amp;height=3" width="100%"/>
 
-📊 GitHub Statistics
+📊  GitHub Statistics
 
 <div align="center">
 
